@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hepsiba\\source\\repos\\test demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33F803EB-EBB4-4E14-9182-641F4B54603B}|test demo\\test demo.csproj|c:\\users\\hepsiba\\source\\repos\\test demo\\test demo\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33F803EB-EBB4-4E14-9182-641F4B54603B}|test demo\\test demo.csproj|solutionrelative:test demo\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "C:\\Users\\Hepsiba\\source\\repos\\test demo\\test demo\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "test demo\\Controllers\\ValuesController.cs",
+              "ToolTip": "C:\\Users\\Hepsiba\\source\\repos\\test demo\\test demo\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "test demo\\Controllers\\ValuesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T09:47:09.744Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
